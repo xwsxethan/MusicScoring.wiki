@@ -2,55 +2,55 @@ Below is a direct excerpt from my research log while creating the difficulty lev
 
 Everything in the xml file goes under the levels tag, like so:
 
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<levels>
-    ...
-</levels>
+    <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+    <levels>
+        ...
+    </levels>
 
 The ... portion will be filled in by notes, intervals, dynamics, tempo, key-signatures, and articulations, as shown below.
 
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<levels>
-    <notes>
-    ...
-    </notes>
-    <intervals>
-    ...
-    </intervals>
-    <dynamics>
-    ...
-    </dynamics>
-    <tempo>
-    ...
-    </tempo>
-    <key-signatures>
-    ...
-    </key-signatures>
-    <articulations>
-    ...
-    </articulations>
-</levels>
+    <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+    <levels>
+        <notes>
+        ...
+        </notes>
+        <intervals>
+        ...
+        </intervals>
+        <dynamics>
+        ...
+        </dynamics>
+        <tempo>
+        ...
+        </tempo>
+        <key-signatures>
+        ...
+        </key-signatures>
+        <articulations>
+        ...
+        </articulations>
+    </levels>
 
 Each section below details how to specify the difficulty values for each type of musical element.  
 
 
 How to specify notes in the xml:
-<notes>
-	<note-value>
-		<range>
-			g3-f4
-		</range>
-		<difficulty>
+    <notes>
+	    <note-value>
+		    <range>
+		    	g3-f4
+		    </range>
+		    <difficulty>
 			1
-		</difficulty>
-	</note-value>
-	<note-value>
-	...
-	</note-value>
-	<note-value>
-	...
-	</note-value>
-</notes>
+		    </difficulty>
+	    </note-value>
+	    <note-value>
+	    ...
+	    </note-value>
+	    <note-value>
+	    ...
+	    </note-value>
+    </notes>
 
 notes is the overall grouping that will hold multiple individual note specifications.
 note-value is one specific note or range that has properties associated with it.
@@ -59,28 +59,28 @@ range specifies the individual note(s) by simply a letter (with or without a sha
 difficulty specifies the actual difficulty number associated with this note or notes, such as an integer between 1 and 10.  
 
 How to specify intervals in the xml:
-<intervals>
-	<interval>
-		<difference>
-		1
-		</difference>
-		<location1>
-		-1
-		</location1>
-		<location2>
-		-1
-		</location2>
-		<difficulty>
-		1
-		</difficulty>
-	</interval>
-	<interval>
-	...
-	</interval>
-	<interval>
-	...
-	</interval>
-</intervals>
+    <intervals>
+	    <interval>
+		    <difference>
+		    1
+		    </difference>
+		    <location1>
+		    -1
+		    </location1>
+		    <location2>
+		    -1
+		    </location2>
+		    <difficulty>
+		    1
+		    </difficulty>
+	    </interval>
+	    <interval>
+	    ...
+	    </interval>
+	    <interval>
+	    ...
+	    </interval>
+    </intervals>
 
 intervals is the overall grouping that will hold multiple individual interval specifications.
 interval is one specific interval that has properties associated with it.
@@ -92,17 +92,17 @@ difficulty specifies the actual difficulty number associated with this interval,
 
 How to specify dynamics in xml:
 
-<dynamics>
-	<mf>
-		1
-	</mf>
-	<mp>
-		2
-	</mp>
-	<f>
-	...
-	</f>
-</dynamics>
+    <dynamics>
+	    <mf>
+		    1
+	    </mf>
+	    <mp>
+		    2
+	    </mp>
+	    <f>
+	    ...
+	    </f>
+    </dynamics>
 
 dynamics is the overall grouping that will hold multiple individual dynamics specifications.
 The next element is named for the dynamic level being specified. To specify fff, make the element <fff></fff>.
@@ -121,16 +121,16 @@ The value of tempo is the multiplier that will be applied to the existing calcul
 
 How to specify key signature difficulty in xml:
 
-<key-signatures>
-	<key-value>
-		<key>
-			C
-		</key>
-		<difficulty>
-			1
-		</difficulty>
-	</key-value>
-</key-signatures>
+    <key-signatures>
+	    <key-value>
+		    <key>
+			    C
+		    </key>
+		    <difficulty>
+			    1
+		    </difficulty>
+	    </key-value>
+    </key-signatures>
 
 key-signatures is the overall grouping that will hold multiple individual key-value specifications.
 key-value is one specific key-signature that has properties associated with it.
@@ -140,26 +140,26 @@ difficulty specifies the actual difficulty number associated with this key, such
 
 How to specify articulation difficulty in xml:
 
-<articulations>
-	<normal>
-		1
-	</normal>
-	<staccato>
-		2
-	</staccato>
-	<tenuto>
-	...
-	</tenuto>
-	<slur>
-	...
-	</slur>
-	<accent>
-	...
-	</accent>
-	<strong-accent>
-	...
-	</strong-accent>
-</articulations>
+    <articulations>
+	    <normal>
+		    1
+	    </normal>
+	    <staccato>
+		    2
+	    </staccato>
+	    <tenuto>
+	    ...
+	    </tenuto>
+	    <slur>
+	    ...
+	    </slur>
+	    <accent>
+	    ...
+	    </accent>
+	    <strong-accent>
+	    ...
+	    </strong-accent>
+    </articulations>
 
 articulations is the overall grouping that will hold multiple individual articulation specifications.
 The next element is named for the articulation being specified. To specify slur, make the element <slur></slur>.
