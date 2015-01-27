@@ -35,6 +35,7 @@ Each section below details how to specify the difficulty values for each type of
 
 
 How to specify notes in the xml:
+
     <notes>
 	    <note-value>
 		    <range>
@@ -59,6 +60,7 @@ range specifies the individual note(s) by simply a letter (with or without a sha
 difficulty specifies the actual difficulty number associated with this note or notes, such as an integer between 1 and 10.  
 
 How to specify intervals in the xml:
+
     <intervals>
 	    <interval>
 		    <difference>
